@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e7490,100:0d1117&height=160&section=header&text=Mihir%20Singh%20Netam&fontSize=42&fontColor=e2e8f0&fontAlignY=45&desc=Building%20Systems%20That%20Scale%20%7C%20AI%20%2F%20Full%20Stack%20%2F%20Backend&descSize=16&descAlignY=68&descColor=94a3b8" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e7490,100:0d1117&height=160&section=header&text=Mihir%20Singh%20Netam&fontSize=42&fontColor=e2e8f0&fontAlignY=45&desc=Full%20Stack%20%7C%20Backend%20%7C%20AI-Enabled%20Systems&descSize=16&descAlignY=68&descColor=94a3b8" width="100%"/>
 
 <!-- Typing SVG -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=1000&color=06B6D4&center=true&vCenter=true&multiline=false&width=620&lines=AI+Agent+Systems+%E2%80%94+Architecture+%26+Orchestration;Full+Stack+Engineer+%7C+Java+%2B+Spring+Boot+%2B+React;Workflow+Automation+%26+Backend+Infrastructure;Building+Production-Grade+Scalable+Applications)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=1000&color=06B6D4&center=true&vCenter=true&multiline=false&width=640&lines=Full+Stack+Developer+%7C+Java+%2B+Spring+Boot+%2B+React;Multi-Tenant+ERP+%26+CRM+Systems+in+Production;Autonomous+AI+Agents+%E2%80%94+ReAct+%2B+RAG+%2B+Tool+Calling;Immediate+Joiner+%7C+Open+to+Relocation)](https://git.io/typing-svg)
 
 <br/>
 
@@ -18,16 +18,17 @@
 
 ## About
 
-I'm a full-stack and backend-focused engineer building scalable web systems, automation pipelines, and AI agent infrastructure. My work sits at the intersection of backend architecture, intelligent automation, and clean system design.
+I'm a full-stack engineer who builds production systems end to end, from PostgreSQL schema design to the React UI on top of it. At **Botivate Services LLP** I went from backend intern to full-time developer, delivering multi-tenant ERP/CRM platforms, REST APIs, and WhatsApp Business API workflows for 5+ client organizations.
 
-Currently focused on engineering an **AI Agent platform** — designing the orchestration layer, tool-calling pipelines, task routing, and memory management that make autonomous agents reliable in production.
+Outside of client work, I build AI agent infrastructure and industrial ERP software: orchestration, tool calling, state machines, and the data integrity that keeps them reliable.
 
-I think in systems. Whether it's a REST API surface, a delegated task workflow, or an event-driven automation chain — the engineering decisions I care about are around correctness, scalability, and maintainability.
+🎓 B.Tech in Computer Science, BIT Durg · PG-DAC, C-DAC Hyderabad
 
 ```
-Current Build  →  AI Agent System (orchestration + tool routing + memory)
-Primary Stack  →  Java · Spring Boot · React.js · PostgreSQL · Node.js
-Focus Areas    →  Backend Architecture · AI Orchestration · Workflow Automation
+Currently Building →  Orbia ERP · Nexus AI · Developer Portfolio
+Core Stack         →  Java · Spring Boot · React · Next.js · Node.js · TypeScript · PostgreSQL
+Focus Areas        →  Backend Architecture · Multi-Tenant Systems · AI-Enabled Workflows
+Availability       →  Immediate Joiner · Open to Relocation
 ```
 
 ---
@@ -38,69 +39,96 @@ Focus Areas    →  Backend Architecture · AI Orchestration · Workflow Automat
 
 **Backend & Core**
 
-[![My Skills](https://skillicons.dev/icons?i=java,spring,nodejs,express&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=java,spring,nodejs,express,ts,hibernate,prisma&theme=dark)](https://skillicons.dev)
 
 **Frontend**
 
-[![My Skills](https://skillicons.dev/icons?i=react,js,next,html,css,scss&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=react,next,redux,js,tailwind,html,css,scss&theme=dark)](https://skillicons.dev)
 
 **Data & Storage**
 
 [![My Skills](https://skillicons.dev/icons?i=postgresql,supabase,mysql,mongodb&theme=dark)](https://skillicons.dev)
 
-**Tooling & Platform**
+**Cloud, DevOps & Tooling**
 
-[![My Skills](https://skillicons.dev/icons?i=git,github,postman,vscode,notion,idea&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=docker,aws,vercel,git,github,postman,maven,vscode,idea&theme=dark)](https://skillicons.dev)
 
 </div>
 
 ---
 
-## Featured Systems
+## Featured Projects
 
-### AI Agent Platform
-> Designing and engineering a modular AI agent system with structured task orchestration, tool-calling pipelines, and persistent memory management. The architecture is built around composable agent modules — each agent operates within a defined scope, can invoke external tools, and passes context through a shared state layer. Focus is on reliability, observability, and the ability to extend capabilities without rearchitecting core flows.
+### Orbia ERP — Industrial Procurement Platform
+> A multi-tenant ERP for construction and infrastructure firms that unifies procurement, inventory, fleet, maintenance, and operations in one auditable platform. Features a 7-stage procurement pipeline with 3-party bidding and automated GST-based PO generation, atomic inventory transactions with moving-average costing and negative-stock prevention, fleet fuel-efficiency tracking, a maintenance work-order state machine, and presigned-URL file uploads. Secured with JWT/Bcrypt auth, Zod validation, and tenant-scoped RBAC middleware.
 
-`Agent Orchestration` · `Tool-Calling Pipeline` · `Memory Management` · `Spring Boot` · `REST` · `PostgreSQL`
-
----
-
-### Unified Ecosystem Engine
-> A unified ERP platform integrating over 20 core operational modules into a single enterprise solution. Engineered with a modular backend architecture to seamlessly handle cross-module workflows, high-concurrency transactions, and centralized state management. The system leverages role-based access control (RBAC) and normalized database schemas to maintain high data integrity, exposing optimized REST endpoints to power a real-time, responsive administration dashboard.
-
-`Express` · `Node.js` · `PostgreSQL` · `JWT Auth` · `React.js` · `RBAC` · `REST API` · `SCSS Modules`
+`React 18` · `Vite` · `Express 5` · `TypeScript` · `Prisma` · `PostgreSQL` · `Supabase` · `Cloudflare R2` · `Zod` · `Vitest` · `Tailwind CSS`
 
 ---
 
-### WhatsApp CRM System
-> An enterprise-grade WhatsApp CRM platform built around a high-concurrency event pipeline for complete messaging lifecycle management. Integrates directly with the WhatsApp Business API to handle inbound message parsing, intent classification, and real-time webhook orchestration. The system features JWT-secured endpoints, a normalized relational data model for contact and conversation states, interactive quick-reply handlers, and templated notification triggers, providing a robust backend foundation for multi-channel sales and support teams.
+### Nexus AI — Autonomous Agent Platform
+> An autonomous AI agent platform with a self-correcting ReAct reasoning loop, dynamic tool invocation, RAG, and long-running task execution. Built on an asynchronous state-machine execution engine using JDK 21 Virtual Threads and PostgreSQL/pgvector, with live execution logs and a React-based Control Room for monitoring agent workflows.
 
-`Node.js` · `Express.js` · `WhatsApp Business API` · `Webhook Architecture` · `Supabase` · `REST`
+`Java 21` · `Spring Boot 3.5` · `LangChain4j` · `Gemini` · `pgvector` · `React 19` · `Spring Data JPA` · `Tailwind CSS`
 
 ---
 
-## Engineering Interests
+### Unified ERP Platform — *Botivate Services LLP*
+> A unified ERP-style platform on the PERN stack that consolidated 5+ fragmented business modules into one application used by **800+ users**. Includes a Permission-Based Access Control (PBAC) system built with Supabase RLS and custom middleware, plus optimized PostgreSQL schemas, triggers, and views that keep data consistent under **500+ concurrent requests**. Approval workflows are automated through the Meta WhatsApp Business API and Resend, with CI/CD via Vercel.
+
+`React` · `Next.js` · `Node.js` · `Express` · `Supabase` · `PostgreSQL` · `Redux` · `Docker` · `AWS`
+
+---
+
+### WhatsApp CRM & Operational Automation
+> A production CRM and messaging automation platform built on WhatsApp Business API webhooks. Handles inbound message parsing, structured message handling, interactive quick-reply handlers, and templated notifications, backed by a normalized relational model for contacts and conversations with role-based access control and JWT-secured endpoints.
+
+`Node.js` · `Express.js` · `PostgreSQL` · `Supabase` · `WhatsApp Business API` · `Webhooks` · `RBAC`
+
+---
+
+### Developer Portfolio
+> A dark-mode, glassmorphic, motion-driven portfolio with structured case studies and interactive transitions. → [mihu-portfolio.vercel.app](https://mihirportfolio-rho.vercel.app/)
+
+`TypeScript` · `React` · `Tailwind CSS` · `Framer Motion` · `GSAP` · `Vercel`
+
+---
+
+## Experience
+
+**Full Stack Developer** · Botivate Services LLP, Raipur · *Jul 2026 – Oct 2026*
+- Delivered custom software for 5+ client organizations using React, Next.js, Node.js, and PostgreSQL, improving multi-tenant architecture efficiency.
+- Refactored core CRM backend workflows and rebuilt the UI with Tailwind CSS, reducing critical bugs.
+- Optimized server-side logic and database operations to cut API latency; kept Docker and AWS deployments stable across 5+ production environments.
+
+**Backend Developer (Intern → Full-time)** · Botivate Services LLP · *Feb 2026 – Jun 2026*
+- Converted from intern to full-time within 5 months on the strength of delivered work.
+- Built the unified ERP platform, PBAC layer, and WhatsApp/Resend approval automation described above.
+
+---
+
+## Engineering Focus
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**Systems & Architecture**
-- Scalable REST API design & versioning
-- Microservice decomposition patterns
-- Database schema optimization & indexing
-- Event-driven & webhook architectures
-- JWT / Auth pipeline security
+**Full-Stack & Backend Systems**
+- End-to-end apps with React, Next.js & TypeScript
+- REST APIs in Java / Spring Boot & Node.js
+- Relational schema design, triggers, views & indexing
+- Multi-tenant architecture, RBAC / PBAC security
+- Dockerized deployment & cloud hosting (AWS, Vercel)
 
 </td>
 <td width="50%" valign="top">
 
-**AI & Automation**
-- AI agent orchestration frameworks
-- LLM tool-calling & function routing
-- Workflow automation pipelines
-- Context & memory management for agents
-- Distributed task coordination
+**AI-Enabled Systems**
+- Agent orchestration, ReAct loops & tool calling
+- RAG with pgvector
+- State-machine workflow execution
+- Webhook & event-driven automation
+- Human-in-the-loop checkpoints & live observability
 
 </td>
 </tr>
@@ -133,14 +161,12 @@ Focus Areas    →  Backend Architecture · AI Orchestration · Workflow Automat
 <img src="https://raw.githubusercontent.com/Mihu008/Mihu008/output/github-contribution-grid-snake-dark.svg" alt="contribution snake" />
 </div>
 
-> *To enable the snake animation: set up a GitHub Actions workflow in your profile repo that generates the SVG to the `output` branch on a schedule.*
-
 ---
 
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e7490,100:0d1117&height=100&section=footer" width="100%"/>
 
-<sub>Building things that work at scale. Open to backend, full-stack, and AI engineering roles.</sub>
+<sub>Immediate joiner · Open to relocation · Full-stack, backend, and AI engineering roles</sub>
 
 </div>
