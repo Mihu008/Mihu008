@@ -88,7 +88,7 @@ Availability       →  Immediate Joiner · Open to Relocation
 ---
 
 ### Developer Portfolio
-> A dark-mode, glassmorphic, motion-driven portfolio with structured case studies and interactive transitions. → [mihu-portfolio.vercel.app](https://mihirportfolio-rho.vercel.app/)
+> A dark-mode, glassmorphic, motion-driven portfolio with structured case studies and interactive transitions. → [mihirportfolio-rho.vercel.app](https://mihirportfolio-rho.vercel.app/)
 
 `TypeScript` · `React` · `Tailwind CSS` · `Framer Motion` · `GSAP` · `Vercel`
 
